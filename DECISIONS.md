@@ -47,9 +47,17 @@ Dated decisions, newest last. Each one says what was decided, why, and what it r
 - **Also decided:** "building speed" 50 m repeats are gradual (about 60, 58, 56, 54 s), not sprints. When time is short, cut from the end of a session, never from the main block or the rests.
 - **Details:** [session 2026-12-05](log/2026-12-05-goal-pace-2200m.md)
 
+## 2026-12-06: The 400 m and 200 m all-out test is dropped
+
+- **Before:** the week started with a critical swim speed test (400 m and 200 m all-out) to set training paces.
+- **Decision:** no all-out 400 m. The benchmark is a timed 1000 m every four weeks, and the threshold set calibrates its own pace from one session to the next.
+- **Why:** the 5 December session already gave enough data to set paces. The goal is a 1000 m time, so a 1000 m swim measures it directly. Two all-out efforts are hard to pace without practice, so the result would be noisy, and they cost a full hard day.
+- **What is lost:** a standard number to compare with other swimmers and with the literature. It can be added back later.
+- **Details:** [session library](plan/sessions.md), [training methods](knowledge/03-training-methods.md)
+
 ## Open items
 
-- 400 m and 200 m all-out test to calculate critical swim speed. Not done yet.
+- First timed 1000 m, to replace the self-reported 2'20 baseline.
 - A controlled comparison: timed 200 m swim against timed 200 m with pull buoy at the same effort.
 - Underwater video or a few coached sessions.
 - Hand count of strokes per length to confirm how the watch counts.

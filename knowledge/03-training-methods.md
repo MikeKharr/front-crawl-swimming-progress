@@ -20,7 +20,8 @@ CSS pace per 100 m = (400 m time − 200 m time) ÷ 2
 
 - The two-distance version is reliable, with variation under 4% [11].
 - It runs about 3% faster than the pace trained swimmers hold for 30 minutes [12], so treat it as slightly optimistic.
-- Retest every 4–6 weeks.
+
+**I decided not to use it.** The test is a good tool, but two all-out swims are hard to pace well without practice, and I already had what it would give me: interval data to set paces from, and a goal that is itself a time trial. My benchmark is a timed 1000 m every four weeks, and the threshold set adjusts its own pace. See [decisions](../DECISIONS.md).
 
 ## Goal-pace progression
 
@@ -36,7 +37,7 @@ Within a step, shrink the rest before extending the distance: 50 s → 30 s → 
 
 | Type | What it trains | Feel |
 |---|---|---|
-| Test | Sets the paces | All-out |
+| Benchmark | Measures progress on the goal distance | Best even effort |
 | Technique | Changing the stroke while fresh | Easy, long rests |
 | Goal pace | What the target speed feels like | Hard but controlled |
 | Threshold | Sustainable speed | Comfortably hard, short rests |
@@ -58,7 +59,8 @@ The sessions are written out in [the session library](../plan/sessions.md).
 
 | Test | How | What it tells you |
 |---|---|---|
-| CSS | 400 m and 200 m all-out | Training paces |
+| 1000 m time trial | 1000 m continuous, even pace, every four weeks | Progress toward the goal |
+| CSS (optional) | 400 m and 200 m all-out | Training paces |
 | Pull buoy | 400 m swim against 400 m with a pull buoy, same effort | Faster by more than 3–4 s per 100 m with the buoy: legs are the brake. Same or slower: look at the catch and pull. |
 | Stroke count | Count both arms for one length | Stroke length, and with the time, stroke rate |
 

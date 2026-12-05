@@ -8,4 +8,4 @@
 
 Why the plan looks like this: [training methods](../knowledge/03-training-methods.md) and [decisions](../DECISIONS.md). How it went in the water: [session log](../log/README.md).
 
-Paces are provisional until the 400 m and 200 m test is done.
+Paces come from the session data and adjust themselves from one session to the next. The progress check is a timed 1000 m every four weeks.

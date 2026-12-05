@@ -17,9 +17,7 @@ One file per session: the numbers from the watch, what they showed, and the orig
 | 12 × 100 m average | 2'04 with 40–70 s rest (2026-12-05) | | 2'00 with 20 s rest |
 | Best 100 m in a set | 1'56 (2026-12-05) | | |
 | Best 50 m in a set | 49 s (2026-12-05) | | |
-| 400 m all-out | not tested | | |
-| 200 m all-out | not tested | | |
-| CSS pace per 100 m | not tested | | about 1'55–1'58 |
+| 200 m swim against 200 m pull buoy, same effort | not tested | | |
 | Watch strokes per 100 m | 38–42 | | similar count at a higher rate |
 
 ## How to add a session

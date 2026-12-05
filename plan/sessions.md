@@ -4,18 +4,18 @@ Each line starts with the total metres for the block. Pool: 25 m. A 3000 m sessi
 
 Paces assume a current continuous pace of about 2'20 / 100 m and a goal of 2'00. Drills are explained in [drills](../knowledge/05-drills.md).
 
-## A. Test + easy (3000 m)
+## A. Benchmark + easy (3000 m)
+
+Once every four weeks. The benchmark is the goal itself: 1000 m continuous.
 
 1. 400 m easy
 2. 200 m building speed (4 × 50 m, 20 s rest), gradual: about 60, 58, 56, 54 s
-3. 400 m all-out, timed
-4. 200 m very easy, then 3 minutes of rest
-5. 200 m all-out, timed
-6. 200 m easy
-7. 1200 m easy, alternating 200 m swim and 200 m with a pull buoy; time one of each
-8. 200 m cool-down
+3. 1000 m continuous, timed, best even effort. Start at about 2'15 pace and hold it; speed up only in the last 200 m.
+4. 200 m very easy
+5. 1000 m easy, alternating 200 m swim and 200 m with a pull buoy; time one of each at the same effort
+6. 200 m cool-down
 
-Result: CSS pace per 100 m = (400 m time − 200 m time) ÷ 2.
+The 400 m and 200 m all-out test (critical swim speed) was dropped from the plan. See [decisions](../DECISIONS.md).
 
 ## B. Technique (3000 m)
 
@@ -47,7 +47,9 @@ Result: CSS pace per 100 m = (400 m time − 200 m time) ÷ 2.
 
 1. 400 m easy
 2. 200 m building speed (4 × 50 m, 20 s rest)
-3. 1200 m at threshold pace (12 × 100 m). Pace: CSS from the test, or 2'08–2'10 until then, with no repeat faster than 2'06. Rest: 30 s; move to 20 s once all twelve are even.
+3. 1200 m at threshold pace (12 × 100 m, 30 s rest). Start at 2'08–2'10, with no repeat faster than 2'06. The set calibrates itself:
+   - all twelve within 3 s of each other and you could have done two more: go 2 s faster next time, or cut the rest to 20 s
+   - the last repeats more than 4 s slower than the first: go 2 s slower next time
 4. 200 m easy
 5. 800 m steady, alternating 200 m swim and 200 m with a pull buoy
 6. 200 m cool-down
