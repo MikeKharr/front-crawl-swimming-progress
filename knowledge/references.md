@@ -20,5 +20,6 @@ Each entry gives the finding as used in this repo, in my own words, and a link. 
 | 14 | Shaw et al. (2006). Exercise for overweight or obesity. Cochrane review. [link](https://pubmed.ncbi.nlm.nih.gov/17054187/) | Exercise alone gives small losses; diet plus exercise beats diet alone |
 | 15 | Gwinup (1987). Weight loss without dietary restriction. *Am J Sports Med* 15:275–279. [link](https://pubmed.ncbi.nlm.nih.gov/3618879/) | Walkers and cyclists lost weight over six months; swimmers did not |
 | 16 | Cox et al. (2010). Swimming and walking in older women. *Metabolism* 59:1562–1573. [link](https://pubmed.ncbi.nlm.nih.gov/20197194/) | Swimmers ended 1.1 kg lighter than walkers at 12 months |
+| 17 | Underwater chronometer and swim pace control, 30 national-level swimmers. *J Sports Sci Med*. [link](https://pmc.ncbi.nlm.nih.gov/articles/PMC3737802) | Feedback given while swimming improved pace control |
 
 Not from a study: the Olympic 10 km times, the "typical adult pace" ranges, the 50–60 strokes a minute rule of thumb, the fault lists, and the timeline estimate. Those are marked as recall, consensus or estimate where they appear.

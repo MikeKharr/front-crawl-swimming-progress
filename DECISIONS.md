@@ -55,6 +55,13 @@ Dated decisions, newest last. Each one says what was decided, why, and what it r
 - **What is lost:** a standard number to compare with other swimmers and with the literature. It can be added back later.
 - **Details:** [session library](plan/sessions.md), [training methods](knowledge/03-training-methods.md)
 
+## 2026-12-06: Pace sense is treated as a skill to train
+
+- **Finding:** I cannot yet control my pace or tell what pace I am swimming.
+- **Decision:** targets are read as seconds per 50 m and checked on the clock after every repeat, with "guess, then look" on every set. Exact paces are not required in the first weeks; getting closer each week is. A tempo trainer is an option, since my pace is set almost entirely by stroke rate.
+- **Why:** the plan is written in paces, so it only works if pace can be felt. Timing feedback while swimming improves pace control.
+- **Details:** [learning to feel pace](knowledge/07-pace-sense.md)
+
 ## Open items
 
 - First timed 1000 m, to replace the self-reported 2'20 baseline.

@@ -10,6 +10,7 @@ What I learned about why adult swimmers are slow and what to do about it. Claims
 | [04-weight-and-swimming.md](04-weight-and-swimming.md) | Does losing weight make you faster, and does swimming make you lose weight? |
 | [05-drills.md](05-drills.md) | How to do the drills used in the plan |
 | [06-reading-apple-watch-swim-data.md](06-reading-apple-watch-swim-data.md) | What the watch numbers mean and how they misled me |
+| [07-pace-sense.md](07-pace-sense.md) | How do you learn to feel and control your pace? |
 | [references.md](references.md) | The studies, with links |
 
 Related: [decisions](../DECISIONS.md), [session library](../plan/sessions.md), [session log](../log/README.md).

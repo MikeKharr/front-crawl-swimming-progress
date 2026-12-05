@@ -10,7 +10,7 @@ Once every four weeks. The benchmark is the goal itself: 1000 m continuous.
 
 1. 400 m easy
 2. 200 m building speed (4 × 50 m, 20 s rest), gradual: about 60, 58, 56, 54 s
-3. 1000 m continuous, timed, best even effort. Start at about 2'15 pace and hold it; speed up only in the last 200 m.
+3. 1000 m continuous, timed, best even effort. Start slower than feels necessary, glance at the clock every 100 or 200 m (about 70 s per 50 m is 2'20 pace), and speed up only in the last 200 m.
 4. 200 m very easy
 5. 1000 m easy, alternating 200 m swim and 200 m with a pull buoy; time one of each at the same effort
 6. 200 m cool-down
@@ -66,6 +66,7 @@ It should feel easy from start to finish.
 
 ## Rules for every session
 
+- Pace is learned, not assumed. Read targets as seconds per 50 m (2'00 pace = 60 s, 2'10 = 65 s, 2'20 = 70 s), check the clock at the wall after every repeat, and guess your time before you look. See [learning to feel pace](../knowledge/07-pace-sense.md).
 - Body position in every easy metre: eyes down, chest pressed slightly in, small quick kick, steady exhale.
 - Short on time: cut the steady or pull-buoy block and shorten the cool-down to 100 m. Keep the warm-up, the main block and the rests.
 - Shoulder pain: stop, and shorten or skip the next session.
