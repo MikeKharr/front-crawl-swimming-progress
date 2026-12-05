@@ -1,0 +1,55 @@
+# Decisions
+
+Dated decisions, newest last. Each one says what was decided, why, and what it replaced. Reversed decisions stay in the list on purpose.
+
+## 2026-12-02: Technique and structure come before weight loss for speed
+
+- **Before:** "With a BMI around 28, my main goal should be to reduce BMI."
+- **Decision:** treat weight and speed as two parallel goals. Weight is handled through eating; speed through technique and structured sessions.
+- **Why:** 8–15 km a week is already a lot of training for 2'20 / 100 m, so fitness and body mass are unlikely to be the main brake. At about 0.7 m/s the energy cost of swimming is driven mostly by how much the legs sink. Body fat is buoyant. Exercise alone produces small weight losses, and the evidence for swimming specifically is mixed.
+- **Details:** [what limits speed](knowledge/01-what-limits-speed.md), [weight and swimming](knowledge/04-weight-and-swimming.md)
+
+## 2026-12-02: Target set at 1 km under 20 minutes
+
+- **Decision:** the goal is 2'00 / 100 m held for 1000 m, from 2'20.
+- **Why it cannot be done on fitness alone:** drag grows with the square of speed, so the power needed grows with roughly its cube. Going 17% faster with the same stroke needs about 59% more power (1.167³ ≈ 1.59).
+- **Details:** [training methods](knowledge/03-training-methods.md)
+
+## 2026-12-02: Stop swimming every session at one pace
+
+- **Before:** continuous front crawl, with some rests and sprints, averaging 2'40 including rest.
+- **Decision:** five session types (test, technique, goal pace, easy aerobic, threshold).
+- **Details:** [session library](plan/sessions.md)
+
+## 2026-12-05: Volume goes to 5 × 3000 m
+
+- **Decision:** 15,000 m a week, with three of the five sessions mostly easy.
+- **Risk accepted:** this is a real jump in volume. Rule: shoulder pain during or after a swim means a shorter session or a day off.
+- **Details:** [5-day week](plan/week-5-sessions.md)
+
+## 2026-12-05: "Short, slipping stroke" diagnosis reversed
+
+- **First reading (wrong):** the watch showed 38–40 next to each pace. Read as strokes per 25 m, that looked like a very short stroke with the hand slipping.
+- **Correction:** the figure is strokes per 100 m, and the watch counts only the arm wearing it. That is about 19–20 strokes per 25 m with both arms, which is normal.
+- **Decision:** the limiter is a low stroke rate (about 36 a minute when cruising), not stroke length. The drill "take 2 fewer strokes per length" was removed and replaced with "quicker rhythm, same stroke count". No pause with the arm extended in front.
+- **Details:** [reading Apple Watch swim data](knowledge/06-reading-apple-watch-swim-data.md), [session 2026-12-04](log/2026-12-04-steady-2500m.md)
+
+## 2026-12-05: Seven days a week only with two short easy days
+
+- **Decision:** if swimming every day, the two added sessions are 2000 m and very easy, for 19,000 m a week. Hard sessions stay at three. Build 5 → 6 → 7 sessions over three weeks.
+- **Why:** 7 × 3000 m would be 21 km with no rest day. Extra days help through more frequent technique practice, not more hard work.
+- **Details:** [7-day week](plan/week-7-sessions.md)
+
+## 2026-12-06: Speed is available; the gap is endurance at that speed, and the legs
+
+- **Evidence:** on 5 December, 12 × 100 m averaged 2'04 with 40–70 s rest, 50 m repeats were at 1'40 pace, and 200 m with a pull buoy was 6–8 s per 100 m faster than easy swimming at lower effort.
+- **Decision:** keep the pace and shrink the rest (30 s, then 20 s). Body-position cues in every easy metre. Pull buoy only where the plan says, because it hides the problem.
+- **Also decided:** "building speed" 50 m repeats are gradual (about 60, 58, 56, 54 s), not sprints. When time is short, cut from the end of a session, never from the main block or the rests.
+- **Details:** [session 2026-12-05](log/2026-12-05-goal-pace-2200m.md)
+
+## Open items
+
+- 400 m and 200 m all-out test to calculate critical swim speed. Not done yet.
+- A controlled comparison: timed 200 m swim against timed 200 m with pull buoy at the same effort.
+- Underwater video or a few coached sessions.
+- Hand count of strokes per length to confirm how the watch counts.

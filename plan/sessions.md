@@ -1,0 +1,71 @@
+# Session library
+
+Each line starts with the total metres for the block. Pool: 25 m. A 3000 m session takes about 80 minutes with the rests as written.
+
+Paces assume a current continuous pace of about 2'20 / 100 m and a goal of 2'00. Drills are explained in [drills](../knowledge/05-drills.md).
+
+## A. Test + easy (3000 m)
+
+1. 400 m easy
+2. 200 m building speed (4 × 50 m, 20 s rest), gradual: about 60, 58, 56, 54 s
+3. 400 m all-out, timed
+4. 200 m very easy, then 3 minutes of rest
+5. 200 m all-out, timed
+6. 200 m easy
+7. 1200 m easy, alternating 200 m swim and 200 m with a pull buoy; time one of each
+8. 200 m cool-down
+
+Result: CSS pace per 100 m = (400 m time − 200 m time) ÷ 2.
+
+## B. Technique (3000 m)
+
+1. 400 m easy
+2. 300 m drills (12 × 25 m, 20 s rest): 100 m six kicks on your side then switch, 100 m closed fists, 100 m normal swim
+3. 800 m rhythm work (16 × 50 m, 20 s rest): odd repeats at a quicker rhythm with the same stroke count, even repeats easy
+4. 1000 m easy continuous, exhaling underwater, no pause with the arm in front
+5. 300 m with a pull buoy
+6. 200 m cool-down
+
+## C. Goal pace (3000 m)
+
+1. 400 m easy
+2. 200 m building speed (4 × 50 m, 20 s rest)
+3. 800 m at goal pace (16 × 50 m in 60 s each, 30 s rest). Stop the block if you miss by more than 3 s twice in a row.
+4. 200 m easy
+5. 800 m steady (4 × 200 m at 2'20 pace, 30 s rest)
+6. 400 m with a pull buoy
+7. 200 m cool-down
+
+## D. Easy aerobic (3000 m)
+
+1. 300 m easy
+2. 2400 m easy (3 × 800 m at 2'25–2'30, 1 minute rest), the middle 800 m with a pull buoy
+3. 150 m fast (6 × 25 m, 30 s rest)
+4. 150 m cool-down
+
+## E. Threshold (3000 m)
+
+1. 400 m easy
+2. 200 m building speed (4 × 50 m, 20 s rest)
+3. 1200 m at threshold pace (12 × 100 m). Pace: CSS from the test, or 2'08–2'10 until then, with no repeat faster than 2'06. Rest: 30 s; move to 20 s once all twelve are even.
+4. 200 m easy
+5. 800 m steady, alternating 200 m swim and 200 m with a pull buoy
+6. 200 m cool-down
+
+## F. Recovery (2000 m)
+
+1. 400 m easy
+2. 300 m drills (12 × 25 m, 20 s rest): 100 m six kicks on your side then switch, 100 m closed fists, 100 m normal swim
+3. 1000 m easy, alternating 200 m swim and 200 m with a pull buoy
+4. 150 m at a quick rhythm (6 × 25 m, 30 s rest), same stroke count as usual
+5. 150 m cool-down
+
+It should feel easy from start to finish.
+
+## Rules for every session
+
+- Body position in every easy metre: eyes down, chest pressed slightly in, small quick kick, steady exhale.
+- Short on time: cut the steady or pull-buoy block and shorten the cool-down to 100 m. Keep the warm-up, the main block and the rests.
+- Shoulder pain: stop, and shorten or skip the next session.
+
+Weekly layouts: [5 days](week-5-sessions.md) · [7 days](week-7-sessions.md)
