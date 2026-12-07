@@ -62,10 +62,17 @@ Dated decisions, newest last. Each one says what was decided, why, and what it r
 - **Why:** the plan is written in paces, so it only works if pace can be felt. Timing feedback while swimming improves pace control.
 - **Details:** [learning to feel pace](knowledge/07-pace-sense.md)
 
+## 2026-12-08: "Legs are the main brake" downgraded to unconfirmed
+
+- **Before:** on 5 December the pull buoy was 6–8 s per 100 m faster than an easy swim, and sinking legs were named as a main brake.
+- **New evidence:** on 7 December, 200 m with the pull buoy took 4:36, 200 m without took 4:37, and a second 200 m with it took 4:36.
+- **Decision:** the leg-position diagnosis is unconfirmed. Body-position cues stay because they cost nothing, but the catch and pull get equal attention, and outside feedback (video or a coach) moves up in priority because the watch cannot settle this.
+- **Second finding:** benchmark, easy swim and easy pull all came out at 2'18. Easy sessions must be swum clearly slower (about 75 s per 50 m), so that there are three distinct gears.
+- **Details:** [session 2026-12-07](log/2026-12-07-benchmark-3000m.md)
+
 ## Open items
 
 - A clean, full 1000 m benchmark. The first attempt on 7 December came out at 950 m (about 23'00 projected).
-- Mark which pieces are swum with the pull buoy.
-- A controlled comparison: timed 200 m swim against timed 200 m with pull buoy at the same effort.
+- Repeat the swim against pull-buoy comparison and note how hard each piece felt.
 - Underwater video or a few coached sessions.
 - Hand count of strokes per length to confirm how the watch counts.

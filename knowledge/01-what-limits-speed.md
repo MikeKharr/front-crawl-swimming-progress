@@ -19,7 +19,7 @@
 - Passive drag is lower in slimmer swimmers with a smaller chest circumference [5], so body size costs something, but it is a different lever from leg position.
 - In 47 male masters swimmers, the slower group (0.65 m/s) had a propelling efficiency of 0.23 and an effective frontal area of 0.39 m², against 0.31 and 0.23 m² for the faster group (0.91 m/s) [6]. That comparison was between age groups, so it is a pointer, not proof: slow swimmers tend to lose on both drag and propulsion.
 
-**My own data agrees:** a pull buoy made me 6–8 s per 100 m faster at lower effort. See [session 2026-12-05](../log/2026-12-05-goal-pace-2200m.md).
+**My own data is mixed:** on 5 December a pull buoy made me 6–8 s per 100 m faster than an easy swim ([session](../log/2026-12-05-goal-pace-2200m.md)). On 7 December, in a cleaner comparison, 200 m with and without it took the same time ([session](../log/2026-12-07-benchmark-3000m.md)). So for me this is unconfirmed.
 
 ## "Maximise distance per stroke" is oversold
 
@@ -36,7 +36,7 @@
 ## What I concluded for myself
 
 1. Fitness is not the main brake at 8–15 km a week.
-2. Sinking legs and a low stroke rate are.
+2. A low stroke rate is. Sinking legs may be, but my two pull-buoy comparisons disagree.
 3. Speed over 50–100 m is already there; holding it without rest is not.
 
 Next: [common faults](02-common-faults.md) · [training methods](03-training-methods.md) · [decisions](../DECISIONS.md)
