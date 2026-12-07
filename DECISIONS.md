@@ -62,17 +62,18 @@ Dated decisions, newest last. Each one says what was decided, why, and what it r
 - **Why:** the plan is written in paces, so it only works if pace can be felt. Timing feedback while swimming improves pace control.
 - **Details:** [learning to feel pace](knowledge/07-pace-sense.md)
 
-## 2026-12-08: "Legs are the main brake" downgraded to unconfirmed
+## 2026-12-08: Sinking legs were real, and the position change closed the gap
 
 - **Before:** on 5 December the pull buoy was 6–8 s per 100 m faster than an easy swim, and sinking legs were named as a main brake.
-- **New evidence:** on 7 December, 200 m with the pull buoy took 4:36, 200 m without took 4:37, and a second 200 m with it took 4:36.
-- **Decision:** the leg-position diagnosis is unconfirmed. Body-position cues stay because they cost nothing, but the catch and pull get equal attention, and outside feedback (video or a coach) moves up in priority because the watch cannot settle this.
+- **New evidence:** on 7 December I swam with a corrected body position from the first length. 200 m with the pull buoy took 4:36, 200 m without took 4:37, and a second 200 m with it took 4:36. The easy swim went from 2'23 to 2'18.
+- **First reading (wrong):** equal times were taken to mean the leg diagnosis was unconfirmed. That missed that the position had been changed on purpose.
+- **Decision:** the diagnosis stands and the fix works. Keep the new position in every metre. The next limiters are stroke rate and the catch, so outside feedback (video or a coach) moves up in priority.
+- **Pull buoy:** stays in the plan as an arm and rotation exercise, not as a test for sinking legs.
 - **Second finding:** benchmark, easy swim and easy pull all came out at 2'18. Easy sessions must be swum clearly slower (about 75 s per 50 m), so that there are three distinct gears.
 - **Details:** [session 2026-12-07](log/2026-12-07-benchmark-3000m.md)
 
 ## Open items
 
 - A clean, full 1000 m benchmark. The first attempt on 7 December came out at 950 m (about 23'00 projected).
-- Repeat the swim against pull-buoy comparison and note how hard each piece felt.
 - Underwater video or a few coached sessions.
 - Hand count of strokes per length to confirm how the watch counts.

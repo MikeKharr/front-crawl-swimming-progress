@@ -6,7 +6,7 @@ If you are an adult who swims a lot but stays slow, this may save you some time.
 
 - Swimming more metres at one comfortable pace made me good at exactly that pace.
 - My speed was never the problem. I could already swim 100 m at goal pace; I could not do it without long rests.
-- A pull buoy first looked like it made me faster, which pointed at sinking legs. A cleaner comparison two days later showed no difference. One uncontrolled test is not a diagnosis.
+- A pull buoy made me 6–8 s per 100 m faster, which pointed at sinking legs. After I corrected my body position, the gap disappeared and my easy pace improved by about 5 s per 100 m.
 - My stroke length was fine. My stroke rate was low.
 
 ## Where things stand

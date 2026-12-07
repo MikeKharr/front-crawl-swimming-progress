@@ -8,7 +8,7 @@ One file per session: the numbers from the watch, what they showed, and the orig
 |---|---|---|---|---|
 | [2026-12-04](2026-12-04-steady-2500m.md) | Unstructured steady swim | 2500 | Sets at 2'14–2'41 pace, 38–40 watch strokes per 100 m, average heart rate 125 | Stroke length is fine; stroke rate is low |
 | [2026-12-05](2026-12-05-goal-pace-2200m.md) | 12 × 100 m with long rest, plus pull buoy | 2200 | 100 m repeats averaged 2'04; 50 m at 1'40 pace; pull buoy 6–8 s per 100 m faster | Speed is there; endurance at speed and leg position are the gaps |
-| [2026-12-07](2026-12-07-benchmark-3000m.md) | First benchmark | 3000 | 950 m continuous in 21:53 (2'18 pace), second part faster than the first; 50 m repeats at 55–58 s | Measured baseline of about 23'00 for 1000 m; pacing by feel is improving; pull buoy made no difference to speed, so the leg diagnosis is unconfirmed |
+| [2026-12-07](2026-12-07-benchmark-3000m.md) | First benchmark | 3000 | 950 m continuous in 21:53 (2'18 pace), second part faster than the first; 50 m repeats at 55–58 s | Measured baseline of about 23'00 for 1000 m; pacing by feel is improving; with a corrected body position the pull buoy no longer made a difference |
 
 ## Benchmarks
 

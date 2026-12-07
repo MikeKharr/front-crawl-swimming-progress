@@ -36,7 +36,7 @@ Not a classic drill, but the one that fits my problem. Swim 50 m at a faster tur
 A float held between the thighs so the legs stay up without kicking.
 
 - **As a test:** compare a timed swim with and without it at the same effort.
-- **As training:** only where the plan says. It feels easier because it fixes body position for you, which is exactly why it should not become a habit.
+- **As training:** with the legs bound together there is nothing to compensate with, so it shows up balance in the rotation and forces a cleaner arm action. Keep it to the blocks in the plan: while your legs still sink, it fixes body position for you and hides the problem. Do not squeeze it hard; that invites cramp.
 
 ## Body-position cues for ordinary swimming
 
