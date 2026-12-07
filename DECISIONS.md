@@ -64,7 +64,8 @@ Dated decisions, newest last. Each one says what was decided, why, and what it r
 
 ## Open items
 
-- First timed 1000 m, to replace the self-reported 2'20 baseline.
+- A clean, full 1000 m benchmark. The first attempt on 7 December came out at 950 m (about 23'00 projected).
+- Mark which pieces are swum with the pull buoy.
 - A controlled comparison: timed 200 m swim against timed 200 m with pull buoy at the same effort.
 - Underwater video or a few coached sessions.
 - Hand count of strokes per length to confirm how the watch counts.

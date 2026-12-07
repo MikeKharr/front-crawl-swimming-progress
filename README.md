@@ -13,7 +13,7 @@ If you are an adult who swims a lot but stays slow, this may save you some time.
 
 | | Start (Dec 2026) | Target |
 |---|---|---|
-| 1 km continuous | about 23'20 (2'20 / 100 m) | under 20'00 (2'00 / 100 m) |
+| 1 km continuous | about 23'00 measured on 7 Dec (2'18 / 100 m) | under 20'00 (2'00 / 100 m) |
 | Weekly volume | 4–5 sessions, 2000–3000 m each | 5 sessions of 3000 m, building to 7 |
 | Stroke | front crawl only | front crawl only |
 | Pool | 25 m | |
