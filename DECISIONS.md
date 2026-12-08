@@ -72,6 +72,14 @@ Dated decisions, newest last. Each one says what was decided, why, and what it r
 - **Second finding:** benchmark, easy swim and easy pull all came out at 2'18. Easy sessions must be swum clearly slower (about 75 s per 50 m), so that there are three distinct gears.
 - **Details:** [session 2026-12-07](log/2026-12-07-benchmark-3000m.md)
 
+## 2026-12-09: Technique session adjusted after the first run
+
+- **Drills:** the third 100 m becomes front scull into swim. The plain normal-swim lengths felt like a wasted slot, and the rhythm block that follows already carries the drills over into swimming.
+- **Pull buoy as a primer:** 200 m with the buoy goes before the long easy swim, 100 m after it. Swimming straight after the buoy made it possible to copy its body position and arm feel.
+- **Recovery with a lower chest:** the recovering arm is freed by rotating the body, not by forcing shoulder mobility.
+- **Evidence it is working:** on 8 December the easy 1000 m was at 2'30 (target 2'30) and the 50 m repeats alternated between about 64 s and about 77 s. Two distinct gears for the first time.
+- **Details:** [session 2026-12-08](log/2026-12-08-technique-3000m.md)
+
 ## Open items
 
 - A clean, full 1000 m benchmark. The first attempt on 7 December came out at 950 m (about 23'00 projected).

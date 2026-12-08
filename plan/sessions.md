@@ -20,11 +20,12 @@ The 400 m and 200 m all-out test (critical swim speed) was dropped from the plan
 ## B. Technique (3000 m)
 
 1. 400 m easy
-2. 300 m drills (12 × 25 m, 20 s rest): 100 m six kicks on your side then switch, 100 m closed fists, 100 m normal swim
-3. 800 m rhythm work (16 × 50 m, 20 s rest): odd repeats at a quicker rhythm with the same stroke count, even repeats easy
-4. 1000 m easy continuous, exhaling underwater, no pause with the arm in front
-5. 300 m with a pull buoy
-6. 200 m cool-down
+2. 300 m drills (12 × 25 m, 20 s rest): 100 m six kicks on your side then switch, 100 m closed fists, 100 m front scull into swim
+3. 800 m rhythm work (16 × 50 m, 20 s rest): odd repeats at a quicker rhythm with the same stroke count (60–62 s), even repeats easy (about 75 s)
+4. 200 m with a pull buoy, to set the body position and the feel of the arms
+5. 1000 m easy continuous at about 75 s per 50 m, copying that feeling, exhaling underwater, no pause with the arm in front
+6. 100 m with a pull buoy
+7. 200 m cool-down
 
 ## C. Goal pace (3000 m)
 
