@@ -31,7 +31,9 @@ The 400 m and 200 m all-out test (critical swim speed) was dropped from the plan
 
 1. 400 m easy
 2. 200 m building speed (4 × 50 m, 20 s rest)
-3. 800 m at goal pace (16 × 50 m in 60 s each, 30 s rest). Stop the block if you miss by more than 3 s twice in a row.
+3. 800 m at goal pace, 2'00 / 100 m, checked at every 50 m (59–62 s; faster is a pacing miss, not a bonus). The block steps up when every repeat is in time:
+   16 × 50 m (20–30 s rest) → **8 × 100 m (30 s rest)** → 4 × 200 m (40 s rest) → 2 × 400 m (60 s rest) → 800 m.
+   Current step in bold, from 2026-12-10. Stop the block if two repeats in a row are more than 3 s per 50 m slower than target.
 4. 200 m easy
 5. 800 m steady (4 × 200 m at 2'20 pace, 30 s rest)
 6. 400 m with a pull buoy
@@ -48,7 +50,7 @@ The 400 m and 200 m all-out test (critical swim speed) was dropped from the plan
 
 1. 400 m easy
 2. 200 m building speed (4 × 50 m, 20 s rest)
-3. 1200 m at threshold pace (12 × 100 m, 30 s rest). Start at 2'08–2'10, with no repeat faster than 2'06. The set calibrates itself:
+3. 1200 m at threshold pace (12 × 100 m, 30 s rest). Start at 2'06–2'08 (63–64 s at 50 m), with no repeat faster than 2'04. The set calibrates itself:
    - all twelve within 3 s of each other and you could have done two more: go 2 s faster next time, or cut the rest to 20 s
    - the last repeats more than 4 s slower than the first: go 2 s slower next time
 4. 200 m easy

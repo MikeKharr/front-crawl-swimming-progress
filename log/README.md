@@ -10,6 +10,7 @@ One file per session: the numbers from the watch, what they showed, and the orig
 | [2026-12-05](2026-12-05-goal-pace-2200m.md) | 12 × 100 m with long rest, plus pull buoy | 2200 | 100 m repeats averaged 2'04; 50 m at 1'40 pace; pull buoy 6–8 s per 100 m faster | Speed is there; endurance at speed and leg position are the gaps |
 | [2026-12-07](2026-12-07-benchmark-3000m.md) | First benchmark | 3000 | 950 m continuous in 21:53 (2'18 pace), second part faster than the first; 50 m repeats at 55–58 s | Measured baseline of about 23'00 for 1000 m; pacing by feel is improving; with a corrected body position the pull buoy no longer made a difference |
 | [2026-12-08](2026-12-08-technique-3000m.md) | Technique | 3000 | 16 × 50 m alternating about 64 s and about 77 s; easy 1000 m at 2'30; relaxed lengths at 29–32 s after drills | Two distinct gears for the first time; third drill changed; pull buoy moved before the easy swim |
+| [2026-12-10](2026-12-10-goal-pace-3000m.md) | Goal pace | 3000 | 16 × 50 m averaged 57 s on about 22 s rest, all ≤ 63 s; 4 × 200 m at 2'15–2'19 | Goal-pace block steps up to 8 × 100 m; threshold starts at 2'06–2'08 |
 
 ## Benchmarks
 
@@ -21,7 +22,8 @@ One file per session: the numbers from the watch, what they showed, and the orig
 | Best 50 m in a set | 49 s (2026-12-05) | | |
 | 200 m swim against 200 m pull buoy | | swim 4:37, pull buoy 4:36 and 4:36 (2026-12-07), effort not recorded | |
 | Watch strokes per 100 m | 38–42 | | similar count at a higher rate |
-| Quick 50 m repeats with 20 s rest | | about 64 s (2026-12-08) | 60 s |
+| Quick 50 m repeats with 20 s rest | about 64 s (2026-12-08) | 57 s average over 16, range 52–63 s (2026-12-10) | 60 s, every repeat 59–62 s |
+| 4 × 200 m steady | | 4:30–4:39 (2026-12-10) | |
 | Easy continuous pace | 2'18, not easy (2026-12-07) | 2'30 on a 2'30 target (2026-12-08) | hold the target |
 
 ## How to add a session

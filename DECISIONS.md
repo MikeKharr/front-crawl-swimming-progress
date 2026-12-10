@@ -80,6 +80,14 @@ Dated decisions, newest last. Each one says what was decided, why, and what it r
 - **Evidence it is working:** on 8 December the easy 1000 m was at 2'30 (target 2'30) and the 50 m repeats alternated between about 64 s and about 77 s. Two distinct gears for the first time.
 - **Details:** [session 2026-12-08](log/2026-12-08-technique-3000m.md)
 
+## 2026-12-11: Goal-pace block steps up; threshold pace tightened
+
+- **Evidence:** on 10 December, 16 × 50 m with about 22 s rest averaged 57 s (1'55 / 100 m); all sixteen were 63 s or faster and the second half was faster than the first. 4 × 200 m "steady" came out at 2'15–2'19.
+- **Decision:** the goal-pace block moves from 16 × 50 m to 8 × 100 m at 2'00 with 30 s rest. The threshold set starts at 2'06–2'08 instead of 2'08–2'10.
+- **Pacing:** only 4 of 16 repeats were in the 59–62 s window. Going faster than target is now treated as a pacing miss. Capacity is ahead of control.
+- **Watch item:** within the set, fast repeats had about 5 fewer watch strokes per 100 m at the same stroke rate. Speed between repeats came from stroke length, which points at the catch. Not yet confirmed; stroke counts are noisy.
+- **Details:** [session 2026-12-10](log/2026-12-10-goal-pace-3000m.md)
+
 ## Open items
 
 - A clean, full 1000 m benchmark. The first attempt on 7 December came out at 950 m (about 23'00 projected).
