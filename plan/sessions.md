@@ -41,6 +41,8 @@ The 400 m and 200 m all-out test (critical swim speed) was dropped from the plan
 
 ## D. Easy aerobic (3000 m)
 
+Check the clock every 100 m. Faster than 2'22 / 100 m means slow down.
+
 1. 300 m easy
 2. 2400 m easy (3 × 800 m at 2'25–2'30, 1 minute rest), the middle 800 m with a pull buoy
 3. 150 m fast (6 × 25 m, 30 s rest)

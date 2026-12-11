@@ -88,6 +88,14 @@ Dated decisions, newest last. Each one says what was decided, why, and what it r
 - **Watch item:** within the set, fast repeats had about 5 fewer watch strokes per 100 m at the same stroke rate. Speed between repeats came from stroke length, which points at the catch. Not yet confirmed; stroke counts are noisy.
 - **Details:** [session 2026-12-10](log/2026-12-10-goal-pace-3000m.md)
 
+## 2026-12-12: Easy days get a clock rule
+
+- **Evidence:** on 11 December, a planned easy day the day after a hard session, only 19% of 2600 m was at easy pace. 55% was at 2'13–2'19 and 26% at goal pace or faster.
+- **Decision:** on easy days, check the clock every 100 m. Faster than 2'22 means slow down. The easy target stays at 2'25–2'30.
+- **Why:** easy days are where the hard days are absorbed. Three hard sessions a week only work if the others are truly easy.
+- **Also noted:** cruising now comes out at 2'13–2'19 without trying, which was benchmark effort a week ago. The stroke-length pattern from 10 December did not repeat, so it stays unconfirmed.
+- **Details:** [session 2026-12-11](log/2026-12-11-easy-aerobic-2600m.md)
+
 ## Open items
 
 - A clean, full 1000 m benchmark. The first attempt on 7 December came out at 950 m (about 23'00 projected).
