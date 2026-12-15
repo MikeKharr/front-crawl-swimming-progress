@@ -12,6 +12,7 @@ One file per session: the numbers from the watch, what they showed, and the orig
 | [2026-12-08](2026-12-08-technique-3000m.md) | Technique | 3000 | 16 × 50 m alternating about 64 s and about 77 s; easy 1000 m at 2'30; relaxed lengths at 29–32 s after drills | Two distinct gears for the first time; third drill changed; pull buoy moved before the easy swim |
 | [2026-12-10](2026-12-10-goal-pace-3000m.md) | Goal pace | 3000 | 16 × 50 m averaged 57 s on about 22 s rest, all ≤ 63 s; 4 × 200 m at 2'15–2'19 | Goal-pace block steps up to 8 × 100 m; threshold starts at 2'06–2'08 |
 | [2026-12-11](2026-12-11-easy-aerobic-2600m.md) | Planned easy, swum mixed | 2600 | 19% easy, 55% at 2'13–2'19, 26% at goal pace or faster | Easy days get a clock rule; cruising is now 2'13–2'19 without trying |
+| 2026-12-12 to 2026-12-14 | No swimming, three days off | 0 | | Planned threshold session moved to 2026-12-15 |
 
 ## Benchmarks
 
