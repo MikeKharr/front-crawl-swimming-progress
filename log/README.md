@@ -12,7 +12,8 @@ One file per session: the numbers from the watch, what they showed, and the orig
 | [2026-12-08](2026-12-08-technique-3000m.md) | Technique | 3000 | 16 × 50 m alternating about 64 s and about 77 s; easy 1000 m at 2'30; relaxed lengths at 29–32 s after drills | Two distinct gears for the first time; third drill changed; pull buoy moved before the easy swim |
 | [2026-12-10](2026-12-10-goal-pace-3000m.md) | Goal pace | 3000 | 16 × 50 m averaged 57 s on about 22 s rest, all ≤ 63 s; 4 × 200 m at 2'15–2'19 | Goal-pace block steps up to 8 × 100 m; threshold starts at 2'06–2'08 |
 | [2026-12-11](2026-12-11-easy-aerobic-2600m.md) | Planned easy, swum mixed | 2600 | 19% easy, 55% at 2'13–2'19, 26% at goal pace or faster | Easy days get a clock rule; cruising is now 2'13–2'19 without trying |
-| 2026-12-12 to 2026-12-14 | No swimming, three days off | 0 | | Planned threshold session moved to 2026-12-15 |
+| 2026-12-12 to 2026-12-14 | No swimming, three days off | 0 | | Threshold session postponed |
+| [2026-12-24](2026-12-24-threshold-2050m.md) | Threshold, stopped by a cramp (date inferred) | 2050 | 12 × 100 m averaged 2'04 on about 32 s rest; repeats 5–10 within 2 s; faded to 2'09–2'11 | Cramp protocol added; same pace as 5 Dec on half the rest |
 
 ## Benchmarks
 
@@ -26,6 +27,7 @@ One file per session: the numbers from the watch, what they showed, and the orig
 | Watch strokes per 100 m | 38–42 | | similar count at a higher rate |
 | Quick 50 m repeats with 20 s rest | about 64 s (2026-12-08) | 57 s average over 16, range 52–63 s (2026-12-10) | 60 s, every repeat 59–62 s |
 | 4 × 200 m steady | | 4:30–4:39 (2026-12-10) | |
+| 12 × 100 m | 2'04 average on 40–70 s rest (2026-12-05) | 2'04 average on about 32 s rest (2026-12-24) | 2'00 on 20 s rest |
 | Easy continuous pace | 2'18, not easy (2026-12-07) | 2'30 on a 2'30 target (2026-12-08) | hold the target |
 
 ## How to add a session

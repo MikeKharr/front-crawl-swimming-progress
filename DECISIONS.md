@@ -96,6 +96,13 @@ Dated decisions, newest last. Each one says what was decided, why, and what it r
 - **Also noted:** cruising now comes out at 2'13–2'19 without trying, which was benchmark effort a week ago. The stroke-length pattern from 10 December did not repeat, so it stays unconfirmed.
 - **Details:** [session 2026-12-11](log/2026-12-11-easy-aerobic-2600m.md)
 
+## 2026-12-31: Cramp protocol; threshold pace held as planned
+
+- **Evidence:** on 24 December (date inferred), 12 × 100 m averaged 2'04 on about 32 s rest, the same pace as 5 December on half the rest. I aimed for about 2'00 rather than the planned 2'06–2'08, and the last two repeats faded to 2'09 and 2'11. Warm-up and build-up were also faster than planned. A severe leg cramp ended the session at 2050 m, the second cramp in three weeks.
+- **Decision:** the threshold target stays at 2'06–2'08 and is to be swum at that pace, by the self-calibration rule. A cramp protocol goes into the rules for every session. After a severe cramp, the next session is easy.
+- **Watch item:** if cramps keep coming despite the protocol, see a doctor; frequent cramps can have causes worth checking.
+- **Details:** [session 2026-12-24](log/2026-12-24-threshold-2050m.md)
+
 ## Open items
 
 - A clean, full 1000 m benchmark. The first attempt on 7 December came out at 950 m (about 23'00 projected).

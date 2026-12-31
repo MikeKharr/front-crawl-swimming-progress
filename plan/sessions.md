@@ -71,6 +71,7 @@ It should feel easy from start to finish.
 
 ## Rules for every session
 
+- Cramp protocol: drink during the session (a bottle at the wall), eat a normal meal with salt a few hours before, keep the ankles relaxed rather than pointed hard, and don't squeeze the pull buoy. At the first twinge, stop, stand and stretch the calf with the toes pulled up, then swim easy. After a severe cramp, end the session and make the next one easy.
 - Pace is learned, not assumed. Read targets as seconds per 50 m (2'00 pace = 60 s, 2'10 = 65 s, 2'20 = 70 s), check the clock at the wall after every repeat, and guess your time before you look. See [learning to feel pace](../knowledge/07-pace-sense.md).
 - Body position in every easy metre: eyes down, chest pressed slightly in, small quick kick, steady exhale.
 - Short on time: cut the steady or pull-buoy block and shorten the cool-down to 100 m. Keep the warm-up, the main block and the rests.
