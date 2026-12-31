@@ -13,6 +13,7 @@ One file per session: the numbers from the watch, what they showed, and the orig
 | [2026-12-10](2026-12-10-goal-pace-3000m.md) | Goal pace | 3000 | 16 × 50 m averaged 57 s on about 22 s rest, all ≤ 63 s; 4 × 200 m at 2'15–2'19 | Goal-pace block steps up to 8 × 100 m; threshold starts at 2'06–2'08 |
 | [2026-12-11](2026-12-11-easy-aerobic-2600m.md) | Planned easy, swum mixed | 2600 | 19% easy, 55% at 2'13–2'19, 26% at goal pace or faster | Easy days get a clock rule; cruising is now 2'13–2'19 without trying |
 | 2026-12-12 to 2026-12-14 | No swimming, three days off | 0 | | Threshold session postponed |
+| 2026-12-15 to 2026-12-23 | No data recorded | | | |
 | [2026-12-24](2026-12-24-threshold-2050m.md) | Threshold, stopped by a cramp (date inferred) | 2050 | 12 × 100 m averaged 2'04 on about 32 s rest; repeats 5–10 within 2 s; faded to 2'09–2'11 | Cramp protocol added; same pace as 5 Dec on half the rest |
 | [2026-12-27](2026-12-27-free-swim-1500m.md) | Free swim, no target pace | 1500 | Fastest 200 m so far, 4:15; about 37 watch strokes per 100 m at about 2'01 | Light day by volume, not by pace |
 | [2026-12-29](2026-12-29-threshold-3000m.md) | Threshold | 3000 | 12 × 100 m averaged 2'05.5 against an aim of 2'05, no fade | Pace stays at 2'05–2'07 until the repeats are even, then rest drops to 20 s |

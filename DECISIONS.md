@@ -109,6 +109,12 @@ Dated decisions, newest last. Each one says what was decided, why, and what it r
 - **Decision:** hold 2'05–2'07 with 30 s rest until all twelve repeats are within 5 s of each other (now 17 s, from 1:57 to 2:14). Then cut the rest to 20 s. Pace goes up only after that.
 - **Details:** [session 2026-12-29](log/2026-12-29-threshold-3000m.md)
 
+## 2026-12-31: Benchmark depends on a cramp-free easy session
+
+- **Evidence:** cramps on 7 December and 24 December (severe), and mild ones again on 27 and/or 29 December.
+- **Decision:** the timed 1000 m planned for about 4 January is swum only if the easy session before it passes without a cramp. Otherwise it moves back a week. If cramps continue despite the protocol, the next step is a doctor, not more adjustments to the plan.
+- **Details:** [session 2026-12-27](log/2026-12-27-free-swim-1500m.md), [session 2026-12-29](log/2026-12-29-threshold-3000m.md)
+
 ## Open items
 
 - A clean, full 1000 m benchmark. The first attempt on 7 December came out at 950 m (about 23'00 projected).
