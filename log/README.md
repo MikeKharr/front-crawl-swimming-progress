@@ -15,6 +15,7 @@ One file per session: the numbers from the watch, what they showed, and the orig
 | 2026-12-12 to 2026-12-14 | No swimming, three days off | 0 | | Threshold session postponed |
 | [2026-12-24](2026-12-24-threshold-2050m.md) | Threshold, stopped by a cramp (date inferred) | 2050 | 12 × 100 m averaged 2'04 on about 32 s rest; repeats 5–10 within 2 s; faded to 2'09–2'11 | Cramp protocol added; same pace as 5 Dec on half the rest |
 | [2026-12-27](2026-12-27-free-swim-1500m.md) | Free swim, no target pace | 1500 | Fastest 200 m so far, 4:15; about 37 watch strokes per 100 m at about 2'01 | Light day by volume, not by pace |
+| [2026-12-29](2026-12-29-threshold-3000m.md) | Threshold | 3000 | 12 × 100 m averaged 2'05.5 against an aim of 2'05, no fade | Pace stays at 2'05–2'07 until the repeats are even, then rest drops to 20 s |
 
 ## Benchmarks
 
@@ -29,7 +30,7 @@ One file per session: the numbers from the watch, what they showed, and the orig
 | Quick 50 m repeats with 20 s rest | about 64 s (2026-12-08) | 57 s average over 16, range 52–63 s (2026-12-10) | 60 s, every repeat 59–62 s |
 | 4 × 200 m steady | | 4:30–4:39 (2026-12-10) | |
 | Fastest 200 m in a session | 4:27 (2026-12-11) | 4:15 (2026-12-27) | 4:00 |
-| 12 × 100 m | 2'04 average on 40–70 s rest (2026-12-05) | 2'04 average on about 32 s rest (2026-12-24) | 2'00 on 20 s rest |
+| 12 × 100 m | 2'04 average on 40–70 s rest (2026-12-05) | 2'05.5 average on about 35 s rest, no fade (2026-12-29); 2'04 on about 32 s with a fade (2026-12-24) | 2'00 on 20 s rest |
 | Easy continuous pace | 2'18, not easy (2026-12-07) | 2'30 on a 2'30 target (2026-12-08) | hold the target |
 
 ## How to add a session

@@ -52,8 +52,8 @@ Check the clock every 100 m. Faster than 2'22 / 100 m means slow down.
 
 1. 400 m easy
 2. 200 m building speed (4 × 50 m, 20 s rest)
-3. 1200 m at threshold pace (12 × 100 m, 30 s rest). Start at 2'06–2'08 (63–64 s at 50 m), with no repeat faster than 2'04. The set calibrates itself:
-   - all twelve within 3 s of each other and you could have done two more: go 2 s faster next time, or cut the rest to 20 s
+3. 1200 m at threshold pace (12 × 100 m, 30 s rest). Current pace: 2'05–2'07 (about 63 s at 50 m), with no repeat faster than 2'03. Once all twelve are within 5 s of each other, cut the rest to 20 s. The set calibrates itself:
+   - all twelve even at 20 s rest and you could have done two more: go 2 s faster next time
    - the last repeats more than 4 s slower than the first: go 2 s slower next time
 4. 200 m easy
 5. 800 m steady, alternating 200 m swim and 200 m with a pull buoy

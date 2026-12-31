@@ -103,6 +103,12 @@ Dated decisions, newest last. Each one says what was decided, why, and what it r
 - **Watch item:** if cramps keep coming despite the protocol, see a doctor; frequent cramps can have causes worth checking.
 - **Details:** [session 2026-12-24](log/2026-12-24-threshold-2050m.md)
 
+## 2026-12-31: Threshold pace set at 2'05–2'07; evenness before less rest
+
+- **Evidence:** on 29 December, 12 × 100 m averaged 2'05.5 with no fade, and the full 3000 m was completed at effort 4. On 24 December the same set at 2'04, after a faster warm-up, faded at the end and the session stopped with a cramp.
+- **Decision:** hold 2'05–2'07 with 30 s rest until all twelve repeats are within 5 s of each other (now 17 s, from 1:57 to 2:14). Then cut the rest to 20 s. Pace goes up only after that.
+- **Details:** [session 2026-12-29](log/2026-12-29-threshold-3000m.md)
+
 ## Open items
 
 - A clean, full 1000 m benchmark. The first attempt on 7 December came out at 950 m (about 23'00 projected).
